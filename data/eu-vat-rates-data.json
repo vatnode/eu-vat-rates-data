@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16",
+  "version": "2026-12-17",
   "source": "European Commission TEDB",
   "publisher": {
     "name": "vatnode.dev",
@@ -290,7 +290,7 @@
         9.0
       ],
       "super_reduced": 3.0,
-      "parking": null,
+      "parking": 9.0,
       "format": "CY + 8 digits + 1 letter",
       "pattern": "^CY\\d{8}[A-Z]$",
       "identifiers": {
